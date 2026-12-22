@@ -93,3 +93,74 @@
   #om-meta-art.screen{padding-top:15px}
   #om-meta-art.screen > .intro{margin-top:23px!important}
 }
+
+/* Two upper worlds, a central one and five others on a mirrored arc.
+   Anchor by the centre of each sphere so that captions don't affect the orbit. */
+#worlds{
+  display:block;position:relative;isolation:isolate;
+  width:min(100%,390px);aspect-ratio:1 / 1.10;
+  padding:0;overflow:visible;align-self:center;
+}
+#worlds .project-planet{
+  position:absolute;left:var(--orbit-x);top:var(--orbit-y);
+  width:32%;margin:0;padding:0;
+  transform:translate(-50%,calc(-.5 * var(--planet-size) * var(--composition-scale)));
+  gap:calc(8px * var(--composition-scale));
+}
+#worlds .planet-omuseum{--orbit-x:36%;--orbit-y:10%}
+#worlds .planet-seaversum{--orbit-x:64%;--orbit-y:10%}
+#worlds .planet-brux{--orbit-x:15%;--orbit-y:31%}
+#worlds .planet-soullux{--orbit-x:85%;--orbit-y:31%}
+#worlds .planet-nadopenarts{--orbit-x:50%;--orbit-y:43%}
+#worlds .planet-holidays{--orbit-x:21%;--orbit-y:64%}
+#worlds .planet-branding{--orbit-x:79%;--orbit-y:64%}
+#worlds .planet-meta{--orbit-x:50%;--orbit-y:83%}
+#worlds .planet-omuseum .project-planet-name{margin-top:calc(5px * var(--composition-scale))}
+#worlds .planet-soullux .project-planet-name{margin-top:calc(2px * var(--composition-scale))}
+#worlds .planet-holidays .project-planet-name{margin-top:calc(clamp(9px,3vw,12px) * var(--composition-scale))}
+@media(max-width:360px){
+  #worlds{--composition-scale:1;aspect-ratio:1 / 1.16}
+  #worlds .planet-meta{--planet-size:64px}
+}
+@media(min-width:760px){
+  #worlds{width:min(106%,460px)}
+  #worlds .planet-soullux .project-planet-name{margin-top:calc(5px * var(--composition-scale))}
+}
+@media(min-width:760px) and (max-width:899px){
+  #worlds{--composition-scale:1;aspect-ratio:1 / 1.16}
+}
+@media(min-width:900px) and (max-width:1050px){#worlds{--composition-scale:1.12}}
+@media(min-width:1051px){#worlds{--composition-scale:1.25}}
+#om-meta-art .cta{
+  justify-content:center;text-align:center;
+  padding:16px 18px;min-height:58px;line-height:1.4;
+}
+#om-meta-art .steps p{overflow-wrap:break-word}
+.skills .learn-link{
+  display:flex;flex-direction:column;gap:9px;align-items:flex-start;
+  text-decoration:none;color:inherit;border-radius:18px;max-width:100%;
+}
+.skills .learn-link:focus-visible,.contact-socials a:focus-visible,.hero-links a:focus-visible{
+  outline:2px solid #94ece6;outline-offset:5px
+}
+.hero-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px;margin-top:15px}
+.hero-links a{font-weight:380;font-size:14px;color:#b1e4f4;letter-spacing:.02em;text-decoration:none;
+  min-height:44px;display:inline-flex;align-items:center}
+.hero-links a:hover{color:white;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:759px){
+  .hero-links{margin-top:9px;gap:4px 20px}
+  .hero-links a{font-size:13px}
+}
+@media(max-width:420px){
+  .skills{column-gap:20px}
+  .skills .skill-label{margin-left:clamp(4px,2vw,9px);font-size:clamp(15px,4.8vw,20px)}
+}
+@media(min-width:760px) and (max-width:940px){
+  .skills .skill-label{margin-left:12px;font-size:23px}
+}
+@media(min-width:760px) and (max-width:1099px){
+  .hero-screen .hero-title{font-size:min(12vw,130px)}
+  .hero-screen .hero-grid{grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr)}
+  .hero-screen .hero-visual{width:100%;max-width:390px;margin-inline:auto}
+}
+#services .seo-services-foot a{font-size:14px;color:#b1e4f4;text-underline-offset:4px}
