@@ -7,7 +7,7 @@
   const syncVisibility = () => { document.documentElement.dataset.projectPageHidden = String(document.hidden); };
   syncVisibility();
   document.addEventListener('visibilitychange', syncVisibility);
-  universe.querySelectorAll('.project-planet').forEach(button => {
+  universe.querySelectorAll('button.project-planet[data-project]').forEach(button => {
     button.setAttribute('aria-haspopup', 'dialog');
     button.setAttribute('aria-controls', 'project-modal');
   });
@@ -17,7 +17,7 @@
   let returnFocus = null;
   let previousInert = false;
   universe.addEventListener('click', event => {
-    const button = event.target.closest('.project-planet');
+    const button = event.target.closest('button.project-planet[data-project]');
     if (button && universe.contains(button)) returnFocus = button;
   }, true);
   const syncDialog = () => {

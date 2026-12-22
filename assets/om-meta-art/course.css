@@ -1,0 +1,95 @@
+/* OM Meta Art. The eighth world is an in-page link, not a project dialog. */
+.about-visual.project-universe{grid-template-areas:". museum museum sea sea ." "brux brux arts arts soul soul" "holidays holidays meta meta branding branding";margin-top:0;align-self:center}
+.project-universe .planet-meta{grid-area:meta;--planet-size:clamp(66px,20vw,86px);--planet-glow:111,246,255;align-self:end;text-decoration:none}
+.planet-meta .project-planet-name{color:#a8f9f2;font-weight:400}
+.planet-holidays,.planet-branding{align-self:end}
+
+#worlds{scroll-margin-block-start:clamp(60px,14svh,145px)}
+#worlds:focus,#om-meta-art:focus{outline:none}
+.project-universe .planet-meta img{filter:drop-shadow(0 0 5px #57eef366) drop-shadow(0 0 12px #9e80ef44)}
+.project-universe .planet-meta .project-planet-art:before{background:radial-gradient(circle,#58fff176,#579af434 54%,transparent 73%)}
+#om-meta-art{overflow:clip}
+#om-meta-art .top{min-height:42px}
+#om-meta-art .top .wordmark{font-size:16px}
+#om-meta-art .top nav{display:flex;align-items:center;gap:30px}
+#om-meta-art .top a{color:#c5d6ef;font-size:13px;text-decoration:none;font-weight:350;letter-spacing:.025em;display:flex;align-items:center;gap:10px;min-height:42px}
+#om-meta-art .top a:hover{color:white}
+#om-meta-art a:focus-visible, #om-meta-art button:focus-visible, #om-meta-art summary:focus-visible{outline:2px solid var(--aqua);outline-offset:5px}
+#om-meta-art .intro{display:grid;grid-template-columns:48% 52%;grid-template-rows:auto auto;align-content:center;padding-block:clamp(40px,5vw,78px)}
+#om-meta-art .heading{grid-area:1/1;align-self:end;z-index:2}
+#om-meta-art .tag{display:flex;align-items:center;gap:15px;font-size:11px;font-weight:410;letter-spacing:.22em;text-transform:uppercase;color:#c9d5f6}
+#om-meta-art .tag img{height:auto;width:52px;margin-left:-3px;filter:drop-shadow(0 0 9px #90bcff55)}
+#om-meta-art .heading h2{font-size:clamp(44px,5.38vw,73px);letter-spacing:.01em;margin:22px 0 26px;line-height:1.05;white-space:nowrap;font-weight:205;width:max-content;background:linear-gradient(113deg,#e4ccff 1%,#c6c9ff 38%,#96d9fb 65%,#74f0de);color:transparent;background-clip:text;-webkit-background-clip:text}
+#om-meta-art .message{grid-area:2/1;align-self:start;position:relative;z-index:1;font-weight:340}
+#om-meta-art .message h3{margin:0 0 18px;font-size:clamp(20px,2vw,27px);letter-spacing:-.023em;font-weight:320;line-height:1.32;color:#f6efff}
+#om-meta-art .message p{font-size:clamp(16px,1.32vw,18px);line-height:1.6;color:rgba(232,239,255,.82);max-width:min(92%,26em);text-wrap:pretty;margin:0}
+#om-meta-art .message p+p{margin-top:13px}
+#om-meta-art .cta{max-width:343px;padding:12px 14px 12px 25px;margin-top:32px;font-size:15.5px;font-weight:590;letter-spacing:0;box-shadow:0 8px 32px #75d4f428}
+#om-meta-art .cta:hover{filter:brightness(1.1);transform:translateY(-2px)}
+#om-meta-art .scene{position:relative;grid-area:1/2/3/3;align-self:center;justify-self:center;width:111%;aspect-ratio:1;pointer-events:none;display:grid;place-items:center;transform:translateX(3%);margin-block:-14%}
+#om-meta-art .scene>*{position:absolute}
+#om-meta-art .glow{inset:-20%;background:radial-gradient(ellipse closest-side at 48% 53%,#5bbcff42,#665dd72a 57%,transparent 100%)}
+#om-meta-art .painting{inset:0;width:100%;height:100%;mask-image:radial-gradient(ellipse 50% 41% at 50% 50%,black 53%,#000d 68%,#0006 83%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 50% 41% at 50% 50%,black 53%,#000d 68%,#0006 83%,transparent 100%)}
+#om-meta-art .celestial{width:100%;height:100%;inset:0;overflow:visible}
+#om-meta-art .glint{filter:drop-shadow(0 0 4px #8ce8ff) drop-shadow(0 0 9px #ad7fff);animation:omGlint 5s ease-in-out infinite alternate}
+@keyframes omGlint{from{opacity:.58}to{opacity:1}}
+#om-meta-art .lesson{border-block:1px solid #b1d5ff38}
+#om-meta-art summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:32px;padding:23px 4px}
+#om-meta-art summary::-webkit-details-marker{display:none}
+#om-meta-art .first{text-transform:uppercase;font-size:11px;letter-spacing:.2em;color:#b3c4de}
+#om-meta-art .summary-name{font-size:22px;font-weight:310;color:#e1e6fa;letter-spacing:.005em}
+#om-meta-art .plus{margin-left:auto;width:25px;height:25px;position:relative;display:grid;place-items:center;transition:transform .3s}
+#om-meta-art .plus:before, #om-meta-art .plus:after{content:'';position:absolute;background:#adebe7;width:21px;height:1px}
+#om-meta-art .plus:after{transform:rotate(90deg)}
+#om-meta-art details[open] .plus{transform:rotate(45deg)}
+#om-meta-art .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;padding:18px 4px 35px}
+#om-meta-art .steps svg{height:32px;fill:none;stroke:currentColor;color:#8de3e9}
+#om-meta-art .steps h3{font-size:23px;font-weight:320;margin:13px 0}
+#om-meta-art .steps p{color:#c7d2e7;font-size:16px;font-weight:340;line-height:1.65;text-wrap:pretty}
+
+@media (min-width:760px) and (max-width:980px){
+  .about-visual.project-universe{--composition-scale:1;width:min(100%,365px)}
+  #om-meta-art .intro{grid-template-columns:53% 47%}
+  #om-meta-art .scene{width:118%}
+  #om-meta-art .message h3{font-size:19px}
+}
+@media (max-width:759px){
+  .about-visual.project-universe{--composition-scale:1.06}
+  #om-meta-art .top{gap:8px}
+  #om-meta-art .top .wordmark{font-size:12px}
+#om-meta-art .wordmark{font-size:12px}#om-meta-art .top{gap:8px}#om-meta-art .top nav{gap:16px}#om-meta-art .top a{font-size:12px;gap:6px}#om-meta-art .lang-switch{gap:1px;padding:3px}#om-meta-art .lang-switch button{padding:7px 8px}
+#om-meta-art .intro{grid-template-columns:100%;grid-template-rows:auto auto auto;padding:0;min-height:0;text-align:center}
+#om-meta-art .heading{grid-area:1/1}
+#om-meta-art .tag{justify-content:center;gap:10px;font-size:9.5px;letter-spacing:.2em}#om-meta-art .tag img{height:auto;width:35px;margin:0}
+#om-meta-art .heading h2{margin:11px auto 0;font-size:min(11.8vw,67px)}
+#om-meta-art .scene{grid-area:2/1;width:min(94vw,449px);margin:-1% 0 -3%;transform:none}
+#om-meta-art .message{grid-area:3/1}
+#om-meta-art .message h3{font-size:clamp(18px,5.13vw,25px);letter-spacing:-.026em;margin-bottom:14px}
+#om-meta-art .message p{margin-inline:auto;max-width:27em;font-size:clamp(15px,3.88vw,17px);line-height:1.5;text-wrap:balance}
+#om-meta-art .message p+p{margin-top:9px}
+#om-meta-art .cta{margin:24px auto 0;max-width:336px;padding:10px 11px 10px 23px;font-size:15px}
+#om-meta-art summary{gap:7px;align-items:flex-start;flex-direction:column;position:relative;padding:19px 0}
+#om-meta-art .first{font-size:9.5px}#om-meta-art .summary-name{font-size:20px}#om-meta-art .plus{position:absolute;right:4px;top:calc(50% - 12px)}
+#om-meta-art .steps{grid-template-columns:1fr;gap:27px;padding:10px 0 26px}
+#om-meta-art .steps h3{margin:6px 0}
+ }
+@media(max-width:365px){
+  #om-meta-art .top .wordmark{font-size:11px}
+  .project-universe .project-planet-name{font-size:11px}
+#om-meta-art .top nav{gap:9px}#om-meta-art .top a{font-size:11px}#om-meta-art .lang-switch button{padding:6px}#om-meta-art .wordmark{font-size:11px}#om-meta-art .cta{font-size:14px;gap:5px}#om-meta-art .message h3{font-size:16.8px}
+}
+@media(prefers-reduced-motion:reduce){
+  #om-meta-art *,#om-meta-art *::before,#om-meta-art *::after{animation:none!important;transition:none!important}
+}
+
+@media(max-width:759px){
+  .omb-about-screen .about-grid{gap:24px}
+  .omb-about-screen .about-grid > div:first-child{display:contents}
+  .omb-about-screen .about-grid .section-title{order:1;text-align:center;font-size:clamp(25px,7.5vw,32px)}
+  .omb-about-screen .about-grid .section-title br{display:none}
+  .omb-about-screen .about-grid .section-kicker{display:none!important}
+  .omb-about-screen .about-grid .copy{order:3;margin-top:0;text-align:center}
+  #worlds{order:2;scroll-margin-block-start:110px}
+  #om-meta-art.screen{padding-top:15px}
+  #om-meta-art.screen > .intro{margin-top:23px!important}
+}

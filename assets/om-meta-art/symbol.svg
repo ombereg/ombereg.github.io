@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="400 46 400 400" role="img" aria-label="OMBEREG META ART new symbol">
+<defs>
+      <linearGradient id="symbol-grad" x1="-165" y1="-125" x2="165" y2="140" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#DB9AFA"/>
+        <stop offset=".36" stop-color="#AE91EE"/>
+        <stop offset=".63" stop-color="#93CBEB"/>
+        <stop offset="1" stop-color="#65DDD6"/>
+      </linearGradient>
+      <linearGradient id="word-grad" x1="220" y1="495" x2="1010" y2="655" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#E2D0F4"/>
+        <stop offset=".50" stop-color="#D6D2ED"/>
+        <stop offset="1" stop-color="#C8EFF0"/>
+      </linearGradient>
+    </defs>
+<g id="symbol" transform="translate(600 246)">
+<circle cx="0" cy="0" r="173" fill="none" stroke="url(#symbol-grad)" stroke-width="9.2"/>
+<clipPath id="symbol-edge"><circle cx="0" cy="0" r="177.6"/></clipPath>
+<g clip-path="url(#symbol-edge)" fill="none" stroke="url(#symbol-grad)" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 0 -173 C -24 -149 -67 -106 -67 -59.5 C -67 -13 -24 30 0 54 L 92.31261 146.31261"/>
+<path d="M 0 -173 C 24 -149 67 -106 67 -59.5 C 67 -13 24 30 0 54 L -92.31261 146.31261"/>
+<path d="M -67 -59.5 C -67 -24 -86 6 -104 24 L -155.60493 75.60493 M 67 -59.5 C 67 -24 86 6 104 24 L 155.60493 75.60493"/>
+</g>
+<circle cx="0" cy="-59.5" r="10.5" fill="url(#symbol-grad)"/>
+</g></svg>
